@@ -1,0 +1,1 @@
+import{d as o,a as s,c as t,_ as n,f as r,z as a,k as c,y as i}from"./blog.js";const d=o({name:"ObSidebar",setup(){const e=s();return{isMobile:t(()=>e.isMobile)}}}),m={key:0};function p(e,f,l,u,_,b){return e.isMobile?c("v-if",!0):(i(),r("div",m,[a(e.$slots,"default")]))}const $=n(d,[["render",p]]);export{$ as S};
