@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://www.zexnocs.top/atom.xml</id>
+  <title>蒟蒻zExNocs&apos;s Blog</title>
+  <updated>2026-11-28T02:20:43.319Z</updated>
+  <author><name>zExNocs</name></author>
+  <link rel="self" type="application/atom+xml" href="https://www.zexnocs.top/atom.xml"/>
+  <link rel="alternate" type="text/html" href="https://www.zexnocs.top/"/>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/Java%20%E5%85%AB%E8%82%A1.html</id>
+    <title>编程语言-Java 八股</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/Java%20%E5%85%AB%E8%82%A1.html"/>
+    <updated>2026-11-28T02:20:43.319Z</updated>
+    <published>2025-04-27T15:55:33.000Z</published>
+    <summary type="text">Java 的各种八股知识</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/%E9%9A%8F%E7%AC%94%E5%AF%BC%E8%88%AA.html</id>
+    <title>随笔导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/%E9%9A%8F%E7%AC%94%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2026-11-24T17:36:44.598Z</updated>
+    <published>2026-11-21T17:39:24.000Z</published>
+    <summary type="text">随笔的小类导航。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%94%E8%AE%B0%E5%AF%BC%E8%88%AA.html</id>
+    <title>笔记导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%94%E8%AE%B0%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2026-11-24T16:06:15.944Z</updated>
+    <summary type="text">关于所有笔记导航的导航。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/%E5%AF%BC%E8%88%AA.html</id>
+    <title>编程语言导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2026-11-24T15:58:04.206Z</updated>
+    <published>2026-04-26T19:22:23.000Z</published>
+    <summary type="text">关于编程语言中语法、api的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%95%B0%E6%8D%AE%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%88%86%E6%9E%90/%E5%AF%BC%E8%88%AA.html</id>
+    <title>数据建模与分析</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%95%B0%E6%8D%AE%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%88%86%E6%9E%90/%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2026-05-04T00:47:51.564Z</updated>
+    <published>2026-04-14T16:03:29.000Z</published>
+    <summary type="text">关于数据建模与分析的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent%E7%9A%84%E8%AE%B0%E5%BF%86%E5%B7%A5%E7%A8%8B.html</id>
+    <title>随笔-AI Agent的记忆工程</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent%E7%9A%84%E8%AE%B0%E5%BF%86%E5%B7%A5%E7%A8%8B.html"/>
+    <updated>2026-02-04T09:46:00.061Z</updated>
+    <published>2026-02-02T05:41:00.000Z</published>
+    <summary type="text">有关大语言模型长周期任务的记忆管理随笔。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent-%E9%9D%A2%E5%90%91LLM%E7%9A%84%E6%99%BA%E8%83%BD%E4%BB%A3%E7%90%86.html</id>
+    <title>随笔-AI Agent-面向LLM的智能代理</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent-%E9%9D%A2%E5%90%91LLM%E7%9A%84%E6%99%BA%E8%83%BD%E4%BB%A3%E7%90%86.html"/>
+    <updated>2026-02-04T06:54:34.516Z</updated>
+    <published>2026-01-31T10:01:03.000Z</published>
+    <summary type="text">有关面向大语言模型（LLM）的现代AI Agent的随笔，是 AI Agent 相关笔记的目录。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent%E7%9A%84%E6%A3%80%E7%B4%A2%E5%B7%A5%E7%A8%8B.html</id>
+    <title>随笔-AI Agent的检索工程</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent%E7%9A%84%E6%A3%80%E7%B4%A2%E5%B7%A5%E7%A8%8B.html"/>
+    <updated>2026-02-04T05:11:37.649Z</updated>
+    <published>2026-02-02T06:02:27.000Z</published>
+    <summary type="text">有关 AI Agent 的检索工程知识和思考，包含 RAG、Skills 技术。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent%E7%9A%84%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E5%B7%A5%E7%A8%8B.html</id>
+    <title>随笔-AI Agent的工具调用工程</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/AI%20Agent/AI%20Agent%E7%9A%84%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E5%B7%A5%E7%A8%8B.html"/>
+    <updated>2026-02-04T05:10:32.038Z</updated>
+    <published>2026-02-02T11:47:09.000Z</published>
+    <summary type="text">有关 AI Agent 的工具调用工程知识和思考，包含 MCP 技术。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%9C%9F%E6%9C%AB.html</id>
+    <title>AADS-高级算法和数据结构期末</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%9C%9F%E6%9C%AB.html"/>
+    <updated>2026-01-31T10:00:32.139Z</updated>
+    <published>2026-01-06T05:49:58.000Z</published>
+    <summary type="text">用于记录AADS-高级算法和数据结构期末复习内容。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%98%A0%E5%B0%84map.html</id>
+    <title>数据结构-映射 Map</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%98%A0%E5%B0%84map.html"/>
+    <updated>2026-01-08T03:06:28.332Z</updated>
+    <published>2024-05-24T12:00:05.000Z</published>
+    <summary type="text">有关映射 map 的笔记。包括其 CDT 和部分 ADT 实现，例如基于哈希表的哈希映射。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/Big-Oh%E5%92%8CMaster.html</id>
+    <title>算法和数据结构-Big-Oh 和 Master 定理</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/Big-Oh%E5%92%8CMaster.html"/>
+    <updated>2026-01-06T06:36:51.797Z</updated>
+    <published>2024-05-24T10:49:36.000Z</published>
+    <summary type="text">有关算法效率分析的笔记，主要是Big-Oh表示法和Master定理。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.html</id>
+    <title>深度学习-强化学习</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.html"/>
+    <updated>2026-01-05T04:16:49.818Z</updated>
+    <published>2026-01-04T21:04:06.000Z</published>
+    <summary type="text">关于深度学习中强化学习的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%AF%BC%E8%88%AA.html</id>
+    <title>深度学习-导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2026-01-05T04:15:43.614Z</updated>
+    <published>2025-12-25T10:00:01.000Z</published>
+    <summary type="text">关于深度学习的笔记导航。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%9C%9F%E6%9C%AB%E6%80%BB%E7%BB%93.html</id>
+    <title>深度学习-期末总结</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%9C%9F%E6%9C%AB%E6%80%BB%E7%BB%93.html"/>
+    <updated>2026-01-04T23:33:41.684Z</updated>
+    <published>2026-01-04T21:24:37.000Z</published>
+    <summary type="text">关于深度学习的期末总结</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/Transformer.html</id>
+    <title>深度学习-Transformer</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/Transformer.html"/>
+    <updated>2026-01-04T23:19:49.480Z</updated>
+    <published>2026-01-04T05:23:44.000Z</published>
+    <summary type="text">关于Transformer模型的笔记，以及其变体 BERT 和 GPT 系列的介绍，涵盖自注意力机制、位置编码、Encoder-Decoder结构、掩码机制和预训练方法等内容，以及 Prompt工程的基本概念和应用。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/RNN%E5%92%8CLSTM.html</id>
+    <title>深度学习-RNN 和 LSTM</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/RNN%E5%92%8CLSTM.html"/>
+    <updated>2026-01-04T23:01:09.618Z</updated>
+    <published>2026-01-03T02:05:05.000Z</published>
+    <summary type="text">关于深度学习中循环神经网络和长短期记忆网络的笔记，包括使用注意力机制解决序列到序列模型中的瓶颈问题。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86NLP.html</id>
+    <title>深度学习-自然语言处理 NLP</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86NLP.html"/>
+    <updated>2026-01-04T22:54:27.977Z</updated>
+    <published>2026-01-03T22:57:51.000Z</published>
+    <summary type="text">关于深度学习中自然语言处理（NLP）和语言模型的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/GNN.html</id>
+    <title>深度学习-GNN</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/GNN.html"/>
+    <updated>2026-01-04T21:01:14.678Z</updated>
+    <published>2026-01-04T19:45:41.000Z</published>
+    <summary type="text">关于深度学习中图神经网络（GNN）的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E5%A4%9A%E4%BB%BB%E5%8A%A1%E5%AD%A6%E4%B9%A0.html</id>
+    <title>深度学习-多任务学习</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E5%A4%9A%E4%BB%BB%E5%8A%A1%E5%AD%A6%E4%B9%A0.html"/>
+    <updated>2026-01-04T19:45:05.203Z</updated>
+    <published>2026-01-04T09:01:09.000Z</published>
+    <summary type="text">关于深度学习中多任务学习的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CNN.html</id>
+    <title>深度学习-CNN</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/CNN.html"/>
+    <updated>2026-01-03T00:53:33.006Z</updated>
+    <published>2025-12-28T04:45:03.000Z</published>
+    <summary type="text">关于深度学习中卷积神经网络的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E6%B1%82%E8%A7%A3%E5%8E%9F%E7%90%86.html</id>
+    <title>线性规划-求解原理</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E6%B1%82%E8%A7%A3%E5%8E%9F%E7%90%86.html"/>
+    <updated>2025-12-31T04:30:36.988Z</updated>
+    <published>2025-12-29T12:14:00.000Z</published>
+    <summary type="text">关于线性规划求解原理的笔记，包括作图法、单纯形法和分支定界法。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E9%80%89%E6%8B%A9%E4%BC%98%E5%8C%96%E9%97%AE%E9%A2%98.html</id>
+    <title>线性规划-选择优化问题</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E9%80%89%E6%8B%A9%E4%BC%98%E5%8C%96%E9%97%AE%E9%A2%98.html"/>
+    <updated>2025-12-31T00:55:44.050Z</updated>
+    <published>2025-12-30T16:17:00.000Z</published>
+    <summary type="text">关于线性规划中选择优化问题的笔记。包括如何使用大 M 法处理变量依赖、如何线性建模无环图，以及经典选择问题模型，包括最小子集覆盖、任务分配、选址、背包问题、装配问题、旅行商问题等。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92%E5%AF%BC%E8%88%AA.html</id>
+    <title>运筹学和线性规划导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2025-12-31T00:35:16.127Z</updated>
+    <published>2025-12-29T09:14:00.000Z</published>
+    <summary type="text">关于线性规划的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E7%BD%91%E7%BB%9C%E6%B5%81.html</id>
+    <title>线性规划-网络流</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E7%BD%91%E7%BB%9C%E6%B5%81.html"/>
+    <updated>2025-12-30T20:39:27.192Z</updated>
+    <published>2025-12-30T04:52:00.000Z</published>
+    <summary type="text">关于线性规划中网络流的笔记，主要介绍运输问题、最小成本流问题和最大流问题的线性规划建模方法及其Excel建模方法。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E5%90%8E%E4%BC%98%E5%8C%96%E5%88%86%E6%9E%90.html</id>
+    <title>线性规划-后优化分析</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%BA%BF%E6%80%A7%E8%A7%84%E5%88%92/%E5%90%8E%E4%BC%98%E5%8C%96%E5%88%86%E6%9E%90.html"/>
+    <updated>2025-12-30T04:45:26.165Z</updated>
+    <published>2025-12-30T04:33:00.000Z</published>
+    <summary type="text">关于线性规划的后优化分析的笔记，主要针对 Excel 求解器的报告进行解读。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%84%9F%E7%9F%A5%E6%9C%BA.html</id>
+    <title>深度学习-感知机</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%84%9F%E7%9F%A5%E6%9C%BA.html"/>
+    <updated>2025-12-29T05:48:30.908Z</updated>
+    <published>2025-12-25T23:50:03.000Z</published>
+    <summary type="text">关于深度学习中感知机和Adaline模型的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0.html</id>
+    <title>深度学习-激活函数</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%BF%80%E6%B4%BB%E5%87%BD%E6%95%B0.html"/>
+    <updated>2025-12-28T05:10:23.422Z</updated>
+    <published>2025-12-26T19:10:03.000Z</published>
+    <summary type="text">关于深度学习中激活函数的作用和常见类型的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%AD%A3%E5%88%99%E5%8C%96.html</id>
+    <title>深度学习-正则化</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%AD%A3%E5%88%99%E5%8C%96.html"/>
+    <updated>2025-12-28T00:56:41.688Z</updated>
+    <published>2025-12-28T00:11:03.000Z</published>
+    <summary type="text">关于深度学习中正则化技术的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E4%BC%98%E5%8C%96%E5%99%A8.html</id>
+    <title>深度学习-优化器</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E4%BC%98%E5%8C%96%E5%99%A8.html"/>
+    <updated>2025-12-27T03:00:11.525Z</updated>
+    <published>2025-12-26T01:00:25.000Z</published>
+    <summary type="text">关于深度学习中优化器的原理和常用类型的笔记。优化器用于使用偏导数更新神经网络的权重参数，以最小化损失函数。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E5%AD%A6%E4%B9%A0%E7%8E%87.html</id>
+    <title>深度学习-学习率</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E5%AD%A6%E4%B9%A0%E7%8E%87.html"/>
+    <updated>2025-12-26T03:39:06.985Z</updated>
+    <published>2025-12-26T01:00:25.000Z</published>
+    <summary type="text">关于深度学习中学习率的作用和调整方法的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E4%BC%98%E5%8C%96%E7%AE%97%E6%B3%95%E5%AF%BC%E8%88%AA.html</id>
+    <title>优化算法导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E4%BC%98%E5%8C%96%E7%AE%97%E6%B3%95%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2025-12-26T01:05:12.576Z</updated>
+    <published>2025-12-13T01:00:25.000Z</published>
+    <summary type="text">关于优化算法的导航笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E4%BA%8C%E5%88%86%E7%B1%BB%E6%A8%A1%E5%9E%8B.html</id>
+    <title>深度学习-二分类模型</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E4%BA%8C%E5%88%86%E7%B1%BB%E6%A8%A1%E5%9E%8B.html"/>
+    <updated>2025-12-25T23:53:45.680Z</updated>
+    <published>2025-12-25T23:24:03.000Z</published>
+    <summary type="text">关于深度学习中二分类模型的介绍与指标公式说明。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%88%AA.html</id>
+    <title>SAI-符号人工智能导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2025-11-23T19:21:59.146Z</updated>
+    <published>2024-10-18T10:00:00.000Z</published>
+    <summary type="text">有关 Symbolic Artificial Intelligence 和算数逻辑学、形式推理的笔记</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91.html</id>
+    <title>数据结构-二叉搜索树 BST</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91.html"/>
+    <updated>2025-11-15T18:45:22.195Z</updated>
+    <published>2024-05-24T12:00:06.000Z</published>
+    <summary type="text">有关二叉搜索树的CDT和部分ADT实现，例如AVL树。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E5%9B%BE%E6%9F%93%E8%89%B2.html</id>
+    <title>问题-图染色</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E5%9B%BE%E6%9F%93%E8%89%B2.html"/>
+    <updated>2025-11-15T18:07:59.182Z</updated>
+    <published>2024-10-18T10:00:53.000Z</published>
+    <summary type="text">有关图染色的问题：让所有的顶点都拥有一个颜色，并且没有两个相邻的顶点颜色相同。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E5%8F%AF%E6%BB%A1%E8%B6%B3%E6%80%A7%E9%97%AE%E9%A2%98SAT.html</id>
+    <title>问题-可满足性问题 SAT</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E5%8F%AF%E6%BB%A1%E8%B6%B3%E6%80%A7%E9%97%AE%E9%A2%98SAT.html"/>
+    <updated>2025-11-15T18:00:56.241Z</updated>
+    <published>2024-10-18T10:00:20.000Z</published>
+    <summary type="text">有关可满足性问题定义和解决算法</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E8%A7%84%E5%88%92.html</id>
+    <title>问题-规划 Planning</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E8%A7%84%E5%88%92.html"/>
+    <updated>2025-11-15T17:59:44.826Z</updated>
+    <published>2024-10-18T10:00:15.000Z</published>
+    <summary type="text">有关规划问题的定义和例子</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E7%BC%96%E7%A8%8B%E5%BA%93.html</id>
+    <title>SAI-编程库</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E7%BC%96%E7%A8%8B%E5%BA%93.html"/>
+    <updated>2025-11-15T17:58:46.953Z</updated>
+    <published>2024-10-18T10:00:12.000Z</published>
+    <summary type="text">有关可以寻找 FOL 和 CSP 问题的可满足性解释的python库介绍。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E9%97%AE%E9%A2%98%E5%AF%BC%E8%88%AA.html</id>
+    <title>问题导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E9%97%AE%E9%A2%98/%E9%97%AE%E9%A2%98%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2025-11-15T16:54:36.867Z</updated>
+    <published>2025-05-24T09:00:00.000Z</published>
+    <summary type="text">关于实际问题中的导航。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E9%99%90%E5%88%B6%E6%BB%A1%E8%B6%B3%E9%97%AE%E9%A2%98CSP.html</id>
+    <title>SAI-限制满足问题CSP</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E9%99%90%E5%88%B6%E6%BB%A1%E8%B6%B3%E9%97%AE%E9%A2%98CSP.html"/>
+    <updated>2025-11-15T16:51:55.759Z</updated>
+    <published>2024-10-18T10:00:03.000Z</published>
+    <summary type="text">有关 CSP 问题和知识系统的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E6%8F%8F%E8%BF%B0%E9%80%BB%E8%BE%91.html</id>
+    <title>SAI-描述逻辑</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E6%8F%8F%E8%BF%B0%E9%80%BB%E8%BE%91.html"/>
+    <updated>2025-11-15T13:30:59.862Z</updated>
+    <published>2024-10-18T10:00:04.000Z</published>
+    <summary type="text">是围绕对象的类别构建的知识的代表。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91FOL.html</id>
+    <title>SAI-一阶逻辑FOL</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%B8%80%E9%98%B6%E9%80%BB%E8%BE%91FOL.html"/>
+    <updated>2025-11-15T13:24:31.244Z</updated>
+    <published>2024-10-18T10:00:01.000Z</published>
+    <summary type="text">有关一阶逻辑FOL的相关术语笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E5%91%BD%E9%A2%98%E9%80%BB%E8%BE%91.html</id>
+    <title>SAI-命题逻辑</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AC%A6%E5%8F%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E5%91%BD%E9%A2%98%E9%80%BB%E8%BE%91.html"/>
+    <updated>2025-11-15T11:48:38.835Z</updated>
+    <published>2024-10-18T10:00:02.000Z</published>
+    <summary type="text">有关命题逻辑定义和其推理系统的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8.html</id>
+    <title>计算机安全</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8.html"/>
+    <updated>2025-11-13T08:37:14.822Z</updated>
+    <published>2025-05-20T10:00:00.000Z</published>
+    <summary type="text">有关 计算机安全 的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/LaTeX/LaTeX.html</id>
+    <title>LaTeX</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/LaTeX/LaTeX.html"/>
+    <updated>2025-11-13T08:37:14.821Z</updated>
+    <published>2024-10-15T10:00:00.000Z</published>
+    <summary type="text">有关 LaTeX 的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%AE%89%E5%8D%93%E5%BC%80%E5%8F%91/%E5%AE%89%E5%8D%93%E5%BC%80%E5%8F%91.html</id>
+    <title>安卓开发</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%AE%89%E5%8D%93%E5%BC%80%E5%8F%91/%E5%AE%89%E5%8D%93%E5%BC%80%E5%8F%91.html"/>
+    <updated>2025-11-13T08:37:14.821Z</updated>
+    <published>2024-12-01T10:00:00.000Z</published>
+    <summary type="text">有关 安卓开发 的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA/%E4%B8%8A%E4%B8%8B%E6%96%87%E6%97%A0%E5%85%B3%E8%AF%AD%E8%A8%80.html</id>
+    <title>FLAT-上下文无关语言(CFL)</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA/%E4%B8%8A%E4%B8%8B%E6%96%87%E6%97%A0%E5%85%B3%E8%AF%AD%E8%A8%80.html"/>
+    <updated>2025-11-08T05:27:56.921Z</updated>
+    <published>2024-05-25T10:49:38.000Z</published>
+    <summary type="text">关于形式语言与自动机理论中上下文无关语言的笔记，包括上下文无关文法、CFG语言派生树、歧义、CFG文法范式、解析器、下推自动机。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA%E5%AF%BC%E8%88%AA.html</id>
+    <title>FLAT-形式语言与自动机理论导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2025-11-07T09:05:11.363Z</updated>
+    <published>2024-05-25T10:49:36.000Z</published>
+    <summary type="text">关于形式语言与自动机理论笔记的导航。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/%E9%9A%8F%E7%AC%94-%E8%AE%A9Aurora%E6%94%AF%E6%8C%81KaTeX%E5%92%8CEmoji.html</id>
+    <title>随笔-让Aurora支持KaTeX和Emoji</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E9%9A%8F%E7%AC%94/%E9%9A%8F%E7%AC%94-%E8%AE%A9Aurora%E6%94%AF%E6%8C%81KaTeX%E5%92%8CEmoji.html"/>
+    <updated>2025-11-07T08:40:33.472Z</updated>
+    <published>2024-05-26T16:00:00.000Z</published>
+    <summary type="text">让Hexo、Aurora主题支持 KaTeX 和 Emoji 的一种方法。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA/%E6%AD%A3%E5%88%99%E8%AF%AD%E8%A8%80.html</id>
+    <title>FLAT-正则语言</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E5%BD%A2%E5%BC%8F%E8%AF%AD%E8%A8%80%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%9C%BA%E7%90%86%E8%AE%BA/%E6%AD%A3%E5%88%99%E8%AF%AD%E8%A8%80.html"/>
+    <updated>2025-11-05T15:51:23.566Z</updated>
+    <published>2024-05-25T10:49:37.000Z</published>
+    <summary type="text">关于形式语言与自动机理论中正则语言的笔记，包括正则法则、正则表达式、有限状态自动机 DFA, NFA、泵原理。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AF%BC%E8%88%AA.html</id>
+    <title>算法和数据结构导航</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AF%BC%E8%88%AA.html"/>
+    <updated>2025-11-02T09:54:54.987Z</updated>
+    <published>2024-05-24T09:00:00.000Z</published>
+    <summary type="text">算法和数据结构。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA%E5%92%8C%E5%AE%9A%E4%B9%89.html</id>
+    <title>算法基础理论和定义</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA%E5%92%8C%E5%AE%9A%E4%B9%89.html"/>
+    <updated>2025-10-31T09:42:26.920Z</updated>
+    <published>2024-05-24T12:00:08.000Z</published>
+    <summary type="text">有关算法的通用基础理论的笔记。包括启发式算法的经典问题例子介绍。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E6%9C%80%E7%9F%AD%E8%B7%AF%E7%AE%97%E6%B3%95.html</id>
+    <title>算法-最短路</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E6%9C%80%E7%9F%AD%E8%B7%AF%E7%AE%97%E6%B3%95.html"/>
+    <updated>2025-10-31T09:27:55.975Z</updated>
+    <published>2024-05-24T12:00:12.000Z</published>
+    <summary type="text">有关最短路问题描述和其解决的算法的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E7%AE%80%E5%8D%95%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92.html</id>
+    <title>算法-简单动态规划</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E7%AE%80%E5%8D%95%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92.html"/>
+    <updated>2025-10-31T09:10:08.437Z</updated>
+    <published>2024-05-24T12:00:11.000Z</published>
+    <summary type="text">有关动态规划的介绍和性质，以及简单的动态规划问题和方法。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E6%8E%92%E5%BA%8F.html</id>
+    <title>算法-排序算法</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E6%8E%92%E5%BA%8F.html"/>
+    <updated>2025-10-31T09:00:55.091Z</updated>
+    <published>2024-05-24T12:00:09.000Z</published>
+    <summary type="text">有关排序算法的性质和简单的排序算法的实现和分析。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E8%B4%AA%E5%BF%83%E7%AE%97%E6%B3%95.html</id>
+    <title>算法-贪心算法</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E7%AE%97%E6%B3%95/%E8%B4%AA%E5%BF%83%E7%AE%97%E6%B3%95.html"/>
+    <updated>2025-10-30T16:37:22.506Z</updated>
+    <published>2024-05-24T12:00:10.000Z</published>
+    <summary type="text">有关贪心算法的介绍和其解决的问题样例，例如最小生成树的 Prim 算法。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E4%BC%98%E5%85%88%E9%98%9F%E5%88%97%E5%92%8C%E5%A0%86.html</id>
+    <title>数据结构-优先队列和堆</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E4%BC%98%E5%85%88%E9%98%9F%E5%88%97%E5%92%8C%E5%A0%86.html"/>
+    <updated>2025-10-30T16:37:02.932Z</updated>
+    <published>2024-05-24T12:00:04.000Z</published>
+    <summary type="text">有关优先队列(ADT) 和其 CDT (堆) 的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E5%90%91%E9%87%8F.html</id>
+    <title>数据结构-向量 Vector</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E5%90%91%E9%87%8F.html"/>
+    <updated>2025-10-30T16:36:58.966Z</updated>
+    <published>2024-05-24T12:00:02.000Z</published>
+    <summary type="text">有关向量 vector 可变大小数组的数据结构笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA%E5%92%8C%E5%AE%9A%E4%B9%89.html</id>
+    <title>数据结构基础理论和定义</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA%E5%92%8C%E5%AE%9A%E4%B9%89.html"/>
+    <updated>2025-10-30T16:36:56.110Z</updated>
+    <published>2024-05-24T11:00:00.000Z</published>
+    <summary type="text">包括数据结构的基础定义，例如抽象ADT和具体CDT。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E9%93%BE%E8%A1%A8.html</id>
+    <title>数据结构-链表</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E9%93%BE%E8%A1%A8.html"/>
+    <updated>2025-10-30T16:36:53.430Z</updated>
+    <published>2024-05-24T12:00:01.000Z</published>
+    <summary type="text">有关链表数据结构的笔记。</summary>
+  </entry>
+  <entry>
+    <id>https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E5%9F%BA%E7%A1%80%E6%A0%91%E7%BB%93%E6%9E%84.html</id>
+    <title>数据结构-基础树结构</title>
+    <link rel="alternate" type="text/html" href="https://www.zexnocs.top/post/%E7%AC%94%E8%AE%B0/%E7%AE%97%E6%B3%95%E5%92%8C%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E5%9F%BA%E7%A1%80%E6%A0%91%E7%BB%93%E6%9E%84.html"/>
+    <updated>2025-10-30T16:36:51.519Z</updated>
+    <published>2024-05-24T12:00:03.000Z</published>
+    <summary type="text">关于基础树结构的相关术语和ADT定义，包括二叉树的定义。</summary>
+  </entry>
+</feed>
