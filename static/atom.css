@@ -1,0 +1,51 @@
+@namespace atom url("http://www.w3.org/2005/Atom");
+@namespace html url("http://www.w3.org/1999/xhtml");
+
+atom|feed {
+  color-scheme: light dark;
+  --ink: #183d47;
+  --muted: #475f65;
+  --line: #bed2cd;
+  --address: #e2eee9;
+  display: block;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 4rem) 1.25rem;
+  background: #f7faf8;
+  color: var(--ink);
+  font: 1rem/1.6 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+atom|feed > atom|title {
+  display: block;
+  font-size: clamp(1.8rem, 5vw, 2.75rem);
+  line-height: 1.2;
+  font-weight: 750;
+}
+html|p { margin: 1rem 0 .5rem; }
+atom|feed > atom|id {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: .4rem .75rem;
+  margin-bottom: 2rem;
+  border-radius: .4rem;
+  background: var(--address);
+  font-family: ui-monospace, monospace;
+  user-select: all;
+}
+
+atom|entry { display: block; padding: 1.1rem 0; border-top: 1px solid var(--line); }
+html|a { color: var(--ink); font-weight: 700; font-size: 1.18rem; text-underline-offset: .18em; }
+html|a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+atom|summary, atom|entry > atom|updated { display: block; }
+atom|entry > atom|updated { margin: .2rem 0; color: var(--muted); font-size: .85rem; }
+
+atom|link, atom|author, atom|published, atom|feed > atom|updated,
+atom|entry > atom|id, atom|entry > atom|title { display: none; }
+
+@media (prefers-color-scheme: dark) {
+  atom|feed { background: #142529; --ink: #e2f2ee; --muted: #b3c9c6; --line: #375057; --address: #243c42; }
+}
