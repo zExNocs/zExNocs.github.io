@@ -3,15 +3,15 @@
 
 atom|feed {
   color-scheme: light dark;
-  --ink: #183d47;
-  --muted: #475f65;
-  --line: #bed2cd;
-  --address: #e2eee9;
+  --ink: #122848;
+  --muted: #506984;
+  --line: #d8e2f1;
+  --address: #e2eeff;
   display: block;
   max-width: 46rem;
   margin: 0 auto;
   padding: clamp(1.25rem, 5vw, 4rem) 1.25rem;
-  background: #f7faf8;
+  background: #f5f8fc;
   color: var(--ink);
   font: 1rem/1.6 system-ui, sans-serif;
   overflow-wrap: anywhere;
@@ -47,5 +47,5 @@ atom|link, atom|author, atom|published, atom|feed > atom|updated,
 atom|entry > atom|id, atom|entry > atom|title { display: none; }
 
 @media (prefers-color-scheme: dark) {
-  atom|feed { background: #142529; --ink: #e2f2ee; --muted: #b3c9c6; --line: #375057; --address: #243c42; }
+  atom|feed { background: #0c1526; --ink: #f1f6ff; --muted: #a6bad5; --line: #2b3d59; --address: #213c60; }
 }
