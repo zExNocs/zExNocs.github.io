@@ -1,0 +1,1 @@
+import{N as u,a9 as f,I as c}from"./blog-Dep7nnxn.js";function i(n,s){const a=c(!1);let e=0;const t=async()=>{const o=++e;a.value=!1;try{const r=await n();o===e&&s?.(r)}catch{o===e&&(a.value=!0)}};return u(t),f(()=>{e++}),{failed:a,reload:t}}export{i as u};
