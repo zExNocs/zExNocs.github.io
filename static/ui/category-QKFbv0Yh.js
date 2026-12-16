@@ -1,0 +1,1 @@
+import{a3 as s,a6 as e,a7 as o}from"./blog-sCHOahEF.js";const r=s({id:"categoryStore",state:()=>({isLoaded:!1,categories:new e().data}),getters:{},actions:{async fetchCategories(){this.isLoaded=!1;const{data:t}=await o();return new Promise(a=>{this.isLoaded=!0,this.categories=new e(t).data,a(this.categories)})}}});export{r as u};
